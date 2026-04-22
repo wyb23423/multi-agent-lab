@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.local
+
+# 数据与向量库
+data/
+!data/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# 测试与构建
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
